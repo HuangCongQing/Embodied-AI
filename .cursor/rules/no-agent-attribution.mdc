@@ -1,0 +1,14 @@
+---
+description: 提交和 PR 不带 Cursor / Claude 署名
+alwaysApply: true
+---
+
+# 提交不要带助手署名
+
+在本仓库执行 `git commit`、`git commit --amend`、`gh pr create` 时：
+
+- 不要加 `Co-authored-by: Cursor <cursoragent@cursor.com>`
+- 不要加 Claude、Claude Code、Anthropic 的 `Co-authored-by`、`Made-with`、`Generated-by`
+- 不要使用 `git commit --trailer` 写入上述行
+
+`.cursor/cli.json` 与 `.claude/settings.json` 已关闭助手署名。`.githooks/commit-msg` 会删掉漏网的上述行；本机需 `git config core.hooksPath .githooks`（本仓库本地已设置）。
