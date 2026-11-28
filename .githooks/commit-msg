@@ -1,0 +1,10 @@
+#!/bin/sh
+# Cursor 和 Claude Code 会在 git commit 时追加署名。这里删掉这些行，其他人的 Co-authored-by 保留。
+f=$1
+tmp="$f.strip"
+awk '
+BEGIN { IGNORECASE = 1 }
+/^co-authored-by:.*(cursor|cursoragent@cursor\.com|claude|claudecode|anthropic)/ { next }
+/^(made-with|generated-by):.*(cursor|claude)/ { next }
+{ print }
+' "$f" > "$tmp" && mv "$tmp" "$f"
