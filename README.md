@@ -63,6 +63,7 @@
 - https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List
 - https://github.com/GT-RIPL/Awesome-LLM-Robotics
 - https://github.com/Jiaaqiliu/Awesome-VLA-Robotics
+- https://github.com/fendouai/awesome-embodied-ai
 
 ## License
 
